@@ -8,15 +8,15 @@ Most pumps have an intake size of anywhere from 1 and 6 inches however, in certa
 
 ![](https://ic.pics.livejournal.com/rajeevmvikas/91699466/1746/1746_800.jpg)
 
-Pressure and head to the maximum.
+**Pressure and head to the maximum.**
 A maximum head for a water pump is referred to the most extensive distance in terms of height over which the pump is capable of pumping water. In the case of example when you purchase an water pump that has 60 meters, and you try to pump water up to levels that are higher than this, then it will flow at in the zero range. In general, the pump you choose must have a head greater than the level you want to use it for.
 
-The pump's quality
+**The pump's quality**
 The first thing you should consider is the name for the pump. The motor's engine will also reveal how good the water pump is. Conduct the required studies and research on what the water pump is expected to be.
 
-The kind of water that will be the subject of pumping
+**The kind of water that will be the subject of pumping**
 The kind of water you intend to pump is a important aspect to think about. Transfer pumps differ than firefighter's pumps. Other kinds are chemical pumps as well as trash pumps.
 
-Conclusion
+**Conclusion**
 When you are buying a water pump is crucial to take into consideration a few factors that will help you ensure you're purchasing a product that can perform
 for to. A few of these factors are factors like the type of water that the pumps are made from, kind of water which requires pumping and its flow speed 
